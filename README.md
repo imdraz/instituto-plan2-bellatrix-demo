@@ -1,5 +1,8 @@
 # Instituto Médico Atlántico Sur · Espacio Terapéutico del Sur
 
+https://imdraz.github.io/instituto-plan2-bellatrix-demo/
+https://imdraz.github.io/instituto-plan2-bellatrix-demo/admin.html
+
 Demo del **Plan Bellatrix**: sitio institucional con solicitud de turnos online, confirmación automática por correo y panel de administración con doble factor.
 
 > Esta versión es una **demostración** con datos ficticios. El backend y el panel real no forman parte de este repositorio.
@@ -21,7 +24,7 @@ Demo del **Plan Bellatrix**: sitio institucional con solicitud de turnos online,
 | Supabase Auth | Acceso de administradores con contraseña y doble factor (TOTP) |
 | Funciones de servidor (Supabase Edge Functions) | Alta de turnos y cambios de turnos, con validaciones y envío de correos |
 | Resend | Correo transaccional: confirmaciones, reprogramaciones y cancelaciones |
-| WhatsApp Business | Previsto para avisos. Pendiente de aprobación de Meta |
+| WhatsApp Business 
 
 ## Flujo de un turno
 
@@ -63,5 +66,4 @@ admin.html      Panel de ejemplo con datos ficticios (no es el panel real)
 styles.css      Estilos
 script.js       Filtros, carrusel, validación, configuración y envío del formulario
 img/            Fotos, logos y fondo
-README.md       Este archivo
 ```
